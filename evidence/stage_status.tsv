@@ -1,0 +1,7 @@
+stage	status	note
+simulation_and_statistics	PASS	84 diploids, 1500 independent variable markers
+PCA_R	PASS	Exit 0
+PLINK	PASS	Exit 0
+ADMIXTURE_K2	PASS	Exit 0
+ADMIXTURE_K3	PASS	Exit 0
+ADMIXTURE_K4	PASS	Exit 0

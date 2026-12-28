@@ -1,0 +1,7 @@
+{
+  "seed": 492781,
+  "n_samples": 84,
+  "n_markers": 1500,
+  "model": "independent ancestry-informative SNPs; diploid; no missing calls; not coalescent simulation",
+  "statistics": "pi and dxy conditional on ascertained polymorphic markers, not per genomic base; admixed samples excluded from population summaries"
+}
